@@ -1,0 +1,65 @@
+{
+  "seed": 42,
+  "epochs_limit": 500,
+  "patience": 50,
+  "split_sizes": {
+    "train": 956,
+    "validation": 321,
+    "test": 322
+  },
+  "best_epochs": {
+    "nn_mse": 389,
+    "nn_ranking": 352
+  },
+  "metrics": {
+    "mean_baseline": {
+      "validation": {
+        "mse": 0.5921157598495483,
+        "rmse": 0.7694905846399606,
+        "mae": 0.6595009565353394
+      },
+      "test": {
+        "mse": 0.6847975850105286,
+        "rmse": 0.8275249754602749,
+        "mae": 0.6927934885025024
+      }
+    },
+    "linear_regression": {
+      "validation": {
+        "mse": 0.4153374433517456,
+        "rmse": 0.6444667899525511,
+        "mae": 0.49986955523490906
+      },
+      "test": {
+        "mse": 0.41377514600753784,
+        "rmse": 0.6432535627631905,
+        "mae": 0.5000134706497192
+      }
+    },
+    "nn_mse": {
+      "validation": {
+        "mse": 0.45458146929740906,
+        "rmse": 0.6742265711890989,
+        "mae": 0.5313097238540649
+      },
+      "test": {
+        "mse": 0.4156491756439209,
+        "rmse": 0.6447085974639403,
+        "mae": 0.5079113245010376
+      }
+    },
+    "nn_ranking": {
+      "validation": {
+        "mse": 0.45077723264694214,
+        "rmse": 0.6713994583308376,
+        "mae": 0.5279076099395752
+      },
+      "test": {
+        "mse": 0.4264051616191864,
+        "rmse": 0.652997060957541,
+        "mae": 0.5142486095428467
+      }
+    }
+  },
+  "note": "Fixed architecture and ranking weight; no Optuna search in this baseline refactor. Test data is not used for early stopping."
+}

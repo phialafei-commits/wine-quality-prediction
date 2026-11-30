@@ -1,0 +1,23 @@
+{
+  "mse": {
+    "validation_mse": 0.4276065528392792,
+    "params": {
+      "width": 32,
+      "lr": 0.008960828770872705
+    },
+    "best_epoch": 318,
+    "trials": 20
+  },
+  "ranking": {
+    "validation_mse": 0.42184609174728394,
+    "params": {
+      "width": 32,
+      "lr": 0.009098077391547426,
+      "weight": 0.30325202180315836,
+      "margin": 0.947675407221411
+    },
+    "best_epoch": 427,
+    "trials": 20
+  },
+  "evaluation_note": "Validation-only exploration; test not evaluated. Validation scores are optimistically selected and are not generalization estimates."
+}
